@@ -381,7 +381,7 @@ screen _avn_trans_back_button():
         xminimum 52
         yminimum 44
 
-        text_size 50
+        text_size 30
         text_bold True
         text_color "#FFFFFF"
         text_hover_color "#00E5FF"
